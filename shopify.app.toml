@@ -2,7 +2,7 @@
 
 client_id = "2a9ef3cba889151b40345e4a7e5b6986"
 name = "aj-customer-agent"
-application_url = "https://example.com"
+application_url = "https://aj-customer-agent.onrender.com"
 embedded = true
 
 [build]
@@ -25,4 +25,4 @@ api_version = "2026-04"
 scopes = "read_customers"
 
 [auth]
-redirect_urls = [ "https://example.com/api/auth" ]
+redirect_urls = [ "https://aj-customer-agent.onrender.com/api/auth" ]
